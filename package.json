@@ -1,0 +1,12 @@
+{
+  "name": "deep-work-trainer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js --open",
+    "restart": "launchctl kickstart -k gui/$(id -u)/com.deepworktrainer",
+    "autostart-off": "launchctl bootout gui/$(id -u)/com.deepworktrainer && rm ~/Library/LaunchAgents/com.deepworktrainer.plist",
+    "test": "node --test"
+  }
+}
